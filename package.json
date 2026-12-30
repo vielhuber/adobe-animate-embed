@@ -1,6 +1,6 @@
 {
     "name": "adobe-animate-embed",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "main": "_build/script.js",
     "exports": {
         ".": {
@@ -32,6 +32,5 @@
     "description": "",
     "author": "",
     "license": "ISC",
-    "dependencies": {},
     "module": "_build/script.mjs"
 }
